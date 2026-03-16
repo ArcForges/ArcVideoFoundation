@@ -1,14 +1,4 @@
 {
-  // ── Clangd ──────────────────────────────────────────────────────────
-  "clangd.arguments": [
-    "--compile-commands-dir=${workspaceFolder}/build",
-    "--header-insertion=iwyu",
-    "--completion-style=detailed",
-    "--background-index",
-    "--clang-tidy",
-    "-j=8"
-  ],
-
   // Disable the built-in C/C++ IntelliSense (clangd replaces it)
   "C_Cpp.intelliSenseEngine": "disabled",
 
