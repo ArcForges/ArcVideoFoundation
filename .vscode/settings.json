@@ -1,6 +1,7 @@
 {
   // Disable the built-in C/C++ IntelliSense (clangd replaces it)
   "C_Cpp.intelliSenseEngine": "disabled",
+  "cmake.useCMakePresets": "always",
 
   // ── Editor ──────────────────────────────────────────────────────────
   // Maple Mono NF CN
