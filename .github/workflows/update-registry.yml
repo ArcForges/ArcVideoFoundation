@@ -28,7 +28,7 @@ jobs:
 
           # Download the source archive exactly as vcpkg_from_github would
           # Must use /archive/ URL (not API tarball) — vcpkg hashes this exact archive
-          ARCHIVE_URL="https://github.com/ArcForgesLabs/ArcStreamFoundation/archive/${COMMIT_SHA}.tar.gz"
+          ARCHIVE_URL="https://github.com/ArcForgesLabs/ArcVideoFoundation/archive/${COMMIT_SHA}.tar.gz"
           curl -fsSL -H "Authorization: token ${GH_TOKEN}" -o /tmp/source.tar.gz "$ARCHIVE_URL"
           HASH=$(sha512sum /tmp/source.tar.gz | cut -d ' ' -f 1)
           echo "hash=$HASH" >> "$GITHUB_OUTPUT"
