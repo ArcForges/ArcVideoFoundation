@@ -88,7 +88,7 @@ jobs:
 
       # ── vcpkg ─────────────────────────────────────────────────
       - name: Setup vcpkg binary caching (GitHub Actions)
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         with:
           script: |
             core.exportVariable('ACTIONS_CACHE_URL', process.env.ACTIONS_CACHE_URL || '');
