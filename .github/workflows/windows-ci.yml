@@ -34,7 +34,7 @@ jobs:
 
       # ── Toolchain ─────────────────────────────────────────────
       - name: Install CMake (Scoop)
-        uses: MinoruSekine/setup-scoop@v4
+        uses: MinoruSekine/setup-scoop@v5
         with:
           apps: cmake
 
