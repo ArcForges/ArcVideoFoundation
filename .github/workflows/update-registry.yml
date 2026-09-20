@@ -15,7 +15,7 @@ jobs:
 
     steps:
       - name: Checkout Foundation
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Calculate SHA512
         id: calc
@@ -37,7 +37,7 @@ jobs:
           echo "SHA512: $HASH"
 
       - name: Checkout Registry
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: ArcForgesLabs/ArcVideoRegistry
           token: ${{ secrets.PAT_FOR_REGISTRY }}
